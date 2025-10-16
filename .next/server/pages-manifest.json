@@ -1,0 +1,10 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/_document": "pages/_document.js",
+  "/": "pages/index.js",
+  "/finance": "pages/finance.js",
+  "/clients": "pages/clients.js",
+  "/api/invoices": "pages/api/invoices.js",
+  "/api/invoices/[id]/pdf": "pages/api/invoices/[id]/pdf.js"
+}
